@@ -18,6 +18,13 @@ Adding/importing data to from cvs:
 ```
 mongoimport --db <database name> --collection <collection name> --type csv --headerline <csv path/file>
 ```
-Using mongodb driver [mongoose] (http://mongoosejs.com) for connecting the the database and serving json with [Express] (http://expressjs.com).
-
-Express [defined here](../blob/master/server.coffee) `get/` functions are used to serve data to the application. 
+Using mongodb driver [mongoose] (http://mongoosejs.com) for connecting the the database and serving json with [Express] (http://expressjs.com)-- server file [here](../blob/master/server.coffee).
+mongoose requires to have schema for the data defined same as the mongodb database's, for example:
+```
+BiosSchema = new Schema({
+  _id: Schema.Types.ObjectId
+  Name: String
+  FirstParagraph: String
+}, collection: 'bios')
+```
+Note that bios is the existing collection on mongo database. Express `get/` functions are used to serve data to the application.
