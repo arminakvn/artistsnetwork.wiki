@@ -20,4 +20,4 @@ mongoimport --db <database name> --collection <collection name> --type csv --hea
 ```
 Using mongodb driver [mongoose] (http://mongoosejs.com) for connecting the the database and serving json with [Express] (http://expressjs.com).
 
-Express [defined here](../blob/master/server) `get/` functions are used to serve data to the application. 
+Express [defined here](../blob/master/server.coffee) `get/` functions are used to serve data to the application. 
